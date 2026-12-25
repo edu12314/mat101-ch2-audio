@@ -1,0 +1,2694 @@
+{
+ "count": 50,
+ "total_runtime_sec": 1325.12,
+ "problems": [
+  {
+   "index": 1,
+   "topic": "Function basics",
+   "question": "Which of the following sets of ordered pairs is a function?",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\{(1,2),(1,3),(2,4)\\}"
+    },
+    {
+     "key": "b",
+     "katex": "\\{(1,2),(2,3),(3,4)\\}"
+    },
+    {
+     "key": "c",
+     "katex": "\\{(1,2),(2,2),(2,3)\\}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "b",
+   "trap": "Repeating a $y$ is allowed; repeating an $x$ with two different $y$ is what breaks it.",
+   "figure": null,
+   "audio": "solutions/audio/problem-01.mp3",
+   "duration_sec": 28.52,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 8.76,
+     "katex": "\\text{a function: every }x\\text{ has exactly one }y",
+     "line": "سؤال definition، مش حساب. الـ function معناها: كل x له y واحدة بس. يعني ممنوع نفس الـ x يتكرر بقيمتين."
+    },
+    {
+     "start": 8.76,
+     "dur": 5.84,
+     "katex": "(1,2),(1,3)\\ \\text{: no}",
+     "line": "نبص على (a): الـ 1 عنده 2 وعنده 3. ده مش function."
+    },
+    {
+     "start": 14.6,
+     "dur": 5.4,
+     "katex": "(2,2),(2,3)\\ \\text{: no}",
+     "line": "ونبص على (c): الـ 2 عنده 2 وعنده 3. برضه مش function."
+    },
+    {
+     "start": 20.0,
+     "dur": 8.52,
+     "katex": "(1,2),(2,3),(3,4)\\ \\text{: yes}",
+     "line": "في (b) كل x ظاهر مرة واحدة: 1 و2 و3، لكل واحد y واحدة. يبقى (b) هو الـ function."
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "topic": "Function basics",
+   "question": "If $f(x)=x^{2}-3x+1$, then $f(-2)=$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "11"
+    },
+    {
+     "key": "b",
+     "katex": "-1"
+    },
+    {
+     "key": "c",
+     "katex": "3"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "a",
+   "trap": "$(-2)^{2}=4$ and $-3(-2)=+6$: both signs flip, and one slip changes the answer.",
+   "figure": null,
+   "audio": "solutions/audio/problem-02.mp3",
+   "duration_sec": 28.6,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 7.96,
+     "katex": "f(x)=x^{2}-3x+1,\\quad x=-2",
+     "line": "تعويض مباشر. أهم حاجة في السؤال ده: الـ bracket. الـ minus جوه الـ bracket، فلازم نحطه في كل مكان فيه x."
+    },
+    {
+     "start": 7.96,
+     "dur": 8.0,
+     "katex": "(-2)^{2}=4",
+     "line": "x تربيع: minus 2 الكل تربيع = زائد 4، مش minus 4. ده أول trap."
+    },
+    {
+     "start": 15.96,
+     "dur": 6.2,
+     "katex": "-3(-2)=+6",
+     "line": "minus 3 في minus 2 = زائد 6، لأن سالب في سالب موجب."
+    },
+    {
+     "start": 22.16,
+     "dur": 6.44,
+     "katex": "f(-2)=4+6+1=11",
+     "line": "نجمع: 4 + 6 + 1 = 11، (a)."
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "topic": "Function basics",
+   "question": "If $f(x)=\\begin{cases}x^{2}, & x<0\\\\ 2x+1, & x\\ge 0\\end{cases}$, then $f(-2)+f(1)=$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "3"
+    },
+    {
+     "key": "b",
+     "katex": "7"
+    },
+    {
+     "key": "c",
+     "katex": "5"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "b",
+   "trap": "Using $2x+1$ for $-2$ gives $-3$ and a wrong total: the condition picks the branch, not convenience.",
+   "figure": null,
+   "audio": "solutions/audio/problem-03.mp3",
+   "duration_sec": 27.64,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 9.2,
+     "katex": "f(x)=\\begin{cases}x^{2}, & x<0\\\\ 2x+1, & x\\ge 0\\end{cases}",
+     "line": "دالة piecewise. أول قرار قبل أي حساب: أي جزء نستخدم لكل رقم؟ الـ condition هو اللي يقرر، مش الرقم نفسه."
+    },
+    {
+     "start": 9.2,
+     "dur": 7.04,
+     "katex": "f(-2)=(-2)^{2}=4",
+     "line": "x = minus 2 أصغر من صفر، فنستخدم x تربيع: f(minus 2) = 4."
+    },
+    {
+     "start": 16.24,
+     "dur": 7.28,
+     "katex": "f(1)=2(1)+1=3",
+     "line": "x = 1 أكبر من أو يساوي صفر، فنستخدم 2x + 1: f(1) = 3."
+    },
+    {
+     "start": 23.52,
+     "dur": 4.12,
+     "katex": "f(-2)+f(1)=7",
+     "line": "نجمع: 4 + 3 = 7، (b)."
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "topic": "Function basics",
+   "question": "Which of the following is NOT a function of $x$?",
+   "options": [
+    {
+     "key": "a",
+     "katex": "y=x^{2}"
+    },
+    {
+     "key": "b",
+     "katex": "y=\\sqrt{x}"
+    },
+    {
+     "key": "c",
+     "katex": "y=2x+1"
+    },
+    {
+     "key": "d",
+     "katex": "x^{2}+y^{2}=4"
+    }
+   ],
+   "correct": "d",
+   "trap": "Reading the question as 'which is a function' and picking $y=x^{2}$.",
+   "figure": null,
+   "audio": "solutions/audio/problem-04.mp3",
+   "duration_sec": 28.04,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 6.36,
+     "katex": "\\text{which relation fails the vertical line test?}",
+     "line": "السؤال بيقول NOT. ده أول حاجة نلاحظها، لأن نص الطلبة بيختار الـ function ويعدّي."
+    },
+    {
+     "start": 6.36,
+     "dur": 9.16,
+     "katex": "x^{2}+y^{2}=4\\;\\Rightarrow\\;y=\\pm\\sqrt{4-x^{2}}",
+     "line": "أي معادلة فيها y تربيع أو y أس زوجي، غالبًا هتدي قيمتين لـ y لنفس x. والدائرة أسوأ: تعطي اتنين."
+    },
+    {
+     "start": 15.52,
+     "dur": 10.44,
+     "katex": "x=0:\\ y=2\\ \\text{or}\\ y=-2",
+     "line": "يعني عند x = 0 مثلاً، y = 2 وy = minus 2. خط رأسي واحد بيقطع الدائرة مرتين، فمش function."
+    },
+    {
+     "start": 25.96,
+     "dur": 2.08,
+     "katex": "x^{2}+y^{2}=4\\ \\text{: not a function}",
+     "line": "يبقى (d) هو اللي مش function."
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "topic": "Function basics",
+   "question": "If $f(x)=2x+1$, then $f(a+1)-f(a)=$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "2"
+    },
+    {
+     "key": "b",
+     "katex": "2a"
+    },
+    {
+     "key": "c",
+     "katex": "2a+2"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "a",
+   "trap": "$2a+2$ comes from forgetting to subtract the $+1$ in $f(a)$.",
+   "figure": null,
+   "audio": "solutions/audio/problem-05.mp3",
+   "duration_sec": 28.84,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 7.52,
+     "katex": "f(x)=2x+1",
+     "line": "الشكل ده بيتكرر في الامتحان: فرق قيمتين للدالة. الـ route: نحسب كل واحدة لوحدها، وبعدين نطرح."
+    },
+    {
+     "start": 7.52,
+     "dur": 10.28,
+     "katex": "f(a+1)=2a+3",
+     "line": "f(a + 1) = 2(a + 1) + 1 = 2a + 3. خد بالك: نوزّع الـ 2 على الاتنين."
+    },
+    {
+     "start": 17.8,
+     "dur": 2.88,
+     "katex": "f(a)=2a+1",
+     "line": "f(a) = 2a + 1."
+    },
+    {
+     "start": 20.68,
+     "dur": 8.16,
+     "katex": "f(a+1)-f(a)=2",
+     "line": "نطرح: (2a + 3) − (2a + 1) = 2. الـ a بتتشال، وده اللي بيخلي الإجابة رقم ثابت، (a)."
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "topic": "Function basics",
+   "question": "If $f(x)=x^{2}+2x$, then $f(x+1)-f(x)=$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "2x+3"
+    },
+    {
+     "key": "b",
+     "katex": "2x+1"
+    },
+    {
+     "key": "c",
+     "katex": "3"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "a",
+   "trap": "$(x+1)^{2}=x^{2}+2x+1$: squaring a bracket is not squaring each term.",
+   "figure": null,
+   "audio": "solutions/audio/problem-06.mp3",
+   "duration_sec": 31.4,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 5.88,
+     "katex": "f(x)=x^{2}+2x",
+     "line": "نفس فكرة اللي قبله، بس الدالة تربيعية. هنا لازم نفك الـ bracket كويس، مش نوزّع."
+    },
+    {
+     "start": 5.88,
+     "dur": 13.72,
+     "katex": "f(x+1)=x^{2}+4x+3",
+     "line": "نفك: (x زائد 1) الكل تربيع زائد 2 في (x زائد 1)، يعني x تربيع زائد 2x زائد 1 زائد 2x زائد 2، يعني x تربيع زائد 4x زائد 3."
+    },
+    {
+     "start": 19.6,
+     "dur": 7.88,
+     "katex": "f(x+1)-f(x)=\\left(x^{2}+4x+3\\right)-\\left(x^{2}+2x\\right)",
+     "line": "ونطرح منها f من x، يعني x تربيع زائد 2x، فالـ x تربيع بتتشال."
+    },
+    {
+     "start": 27.48,
+     "dur": 3.92,
+     "katex": "=2x+3",
+     "line": "يفضل 2x + 3، (a)."
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "topic": "Domain and range",
+   "question": "Find the domain of $f(x)=\\dfrac{5}{x+2}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "x\\neq 2"
+    },
+    {
+     "key": "b",
+     "katex": "x>-2"
+    },
+    {
+     "key": "c",
+     "katex": "x\\neq -2"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "c",
+   "trap": "$x\\\\neq 2$ comes from reading the sign of the constant, not the solution of $x+2=0$.",
+   "figure": null,
+   "audio": "solutions/audio/problem-07.mp3",
+   "duration_sec": 21.4,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 6.48,
+     "katex": "f(x)=\\dfrac{5}{x+2}",
+     "line": "دالة كسرية. الـ rule الوحيدة: الـ denominator ممنوع يساوي صفر. مفيش root، فمفيش شرط تاني."
+    },
+    {
+     "start": 6.48,
+     "dur": 8.04,
+     "katex": "x+2=0\\;\\Rightarrow\\;x=-2",
+     "line": "نساوي المقام بصفر: x + 2 = 0، يعني x = minus 2. القيمة دي هي الممنوعة."
+    },
+    {
+     "start": 14.52,
+     "dur": 6.88,
+     "katex": "x\\in\\mathbb{R}\\setminus\\{-2\\}",
+     "line": "الـ domain: كل الأعداد ماعدا minus 2، يعني x لا تساوي minus 2، (c)."
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "topic": "Domain and range",
+   "question": "Find the domain of $f(x)=\\dfrac{x}{x^{2}-9}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\text{None of these}"
+    },
+    {
+     "key": "b",
+     "katex": "x\\neq 3"
+    },
+    {
+     "key": "c",
+     "katex": "x\\neq 9"
+    },
+    {
+     "key": "d",
+     "katex": "x\\neq \\pm 3"
+    }
+   ],
+   "correct": "d",
+   "trap": "$x\\\\neq 9$ is the trap: $x^{2}=9$ gives two values, not the number 9.",
+   "figure": null,
+   "audio": "solutions/audio/problem-08.mp3",
+   "duration_sec": 25.56,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 8.76,
+     "katex": "f(x)=\\dfrac{x}{x^{2}-9}",
+     "line": "كسرية تاني، بس المقام تربيعي. الـ route: نحل المقام = 0، ومش ننسى إن التربيعي بيدي حلين."
+    },
+    {
+     "start": 8.76,
+     "dur": 8.24,
+     "katex": "x^{2}-9=0\\;\\Rightarrow\\;x=\\pm 3",
+     "line": "x تربيع ناقص 9 يساوي صفر، يعني x تربيع يساوي 9، يعني x يساوي 3 أو x يساوي minus 3."
+    },
+    {
+     "start": 17.0,
+     "dur": 8.56,
+     "katex": "x\\neq\\pm 3",
+     "line": "الاتنين ممنوعين، والـ numerator مالوش علاقة. يبقى x لا تساوي زائد أو سالب 3، (d)."
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "topic": "Domain and range",
+   "question": "Find the domain of $f(x)=\\sqrt{x+7}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "x>-7"
+    },
+    {
+     "key": "b",
+     "katex": "x\\ge 7"
+    },
+    {
+     "key": "c",
+     "katex": "x\\ge -7"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "c",
+   "trap": "$x>-7$ excludes the endpoint, but $\\\\sqrt{0}$ is fine, so the bracket is closed.",
+   "figure": null,
+   "audio": "solutions/audio/problem-09.mp3",
+   "duration_sec": 20.88,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 8.8,
+     "katex": "f(x)=\\sqrt{x+7}",
+     "line": "جذر تربيعي. الشرط: اللي جوه الجذر أكبر من أو يساوي صفر. لاحظ: يساوي صفر مسموح، لأن جذر صفر بصفر."
+    },
+    {
+     "start": 8.8,
+     "dur": 6.32,
+     "katex": "x+7\\ge 0\\;\\Rightarrow\\;x\\ge -7",
+     "line": "x + 7 أكبر من أو يساوي 0، يعني x أكبر من أو يساوي minus 7."
+    },
+    {
+     "start": 15.12,
+     "dur": 5.76,
+     "katex": "x\\in[-7,\\infty)",
+     "line": "الـ interval: من minus 7 للـ infinity، وminus 7 داخلة. يعني (c)."
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "topic": "Domain and range",
+   "question": "Find the domain of $f(x)=\\sqrt{10-5x}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "x\\ge 2"
+    },
+    {
+     "key": "b",
+     "katex": "x\\le 2"
+    },
+    {
+     "key": "c",
+     "katex": "x<2"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "b",
+   "trap": "$x\\\\ge 2$ is the sign-flip trap: with a minus in front of $x$ the direction reverses.",
+   "figure": null,
+   "audio": "solutions/audio/problem-10.mp3",
+   "duration_sec": 23.36,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 7.0,
+     "katex": "f(x)=\\sqrt{10-5x}",
+     "line": "جذر، بس اللي جوه فيه minus على الـ x. ده اللي بيقلب اتجاه المتباينة في الآخر، فخد بالك."
+    },
+    {
+     "start": 7.0,
+     "dur": 3.88,
+     "katex": "10-5x\\ge 0",
+     "line": "10 − 5x أكبر من أو يساوي 0."
+    },
+    {
+     "start": 10.88,
+     "dur": 11.24,
+     "katex": "x\\le 2",
+     "line": "ننقل: 10 أكبر من أو يساوي 5x، يعني x أصغر من أو يساوي 2. الاتجاه اتقلب لأننا قسمنا على 5 بعد ترتيب."
+    },
+    {
+     "start": 22.12,
+     "dur": 1.24,
+     "katex": "x\\in(-\\infty,2]",
+     "line": "يبقى (b)."
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "topic": "Domain and range",
+   "question": "Find the domain of $f(x)=\\sqrt{x^{2}-25}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "[-5,5]"
+    },
+    {
+     "key": "b",
+     "katex": "(-\\infty,-5]\\cup[5,\\infty)"
+    },
+    {
+     "key": "c",
+     "katex": "[5,\\infty)"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "b",
+   "trap": "$[-5,5]$ is the trap: inside the roots the expression is negative, and a negative under a square root is not allowed.",
+   "figure": null,
+   "audio": "solutions/audio/problem-11.mp3",
+   "duration_sec": 28.52,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 7.12,
+     "katex": "f(x)=\\sqrt{x^{2}-25}",
+     "line": "جذر، واللي جوه تربيعي. الشرط: x تربيع ناقص 25 أكبر من أو يساوي صفر."
+    },
+    {
+     "start": 7.12,
+     "dur": 8.36,
+     "katex": "(x-5)(x+5)\\ge 0",
+     "line": "نفك: (x − 5)(x + 5) أكبر من أو يساوي 0. الـ roots: 5 وminus 5."
+    },
+    {
+     "start": 15.48,
+     "dur": 7.92,
+     "katex": "x\\le -5\\ \\text{or}\\ x\\ge 5",
+     "line": "الشكل U موجب بره الـ roots، يعني خارج المدى بينهم، مش جواه. ده عكس اللي بيحصل في متباينة أصغر من."
+    },
+    {
+     "start": 23.4,
+     "dur": 5.12,
+     "katex": "x\\in(-\\infty,-5]\\cup[5,\\infty)",
+     "line": "بالـ interval: من minus infinity لـ minus 5، ومن 5 للـ infinity، (b)."
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "topic": "Domain and range",
+   "question": "Find the domain of $f(x)=\\dfrac{1}{\\sqrt{x-4}}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "x\\ge 4"
+    },
+    {
+     "key": "b",
+     "katex": "x\\neq 4"
+    },
+    {
+     "key": "c",
+     "katex": "x>4"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "c",
+   "trap": "$x\\\\ge 4$ keeps the endpoint, but there the denominator is zero.",
+   "figure": null,
+   "audio": "solutions/audio/problem-12.mp3",
+   "duration_sec": 23.52,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 5.36,
+     "katex": "f(x)=\\dfrac{1}{\\sqrt{x-4}}",
+     "line": "السؤال ده فيه شرطين في نفس الوقت، ولازم الاتنين: root، وكمان الكسر."
+    },
+    {
+     "start": 5.36,
+     "dur": 4.04,
+     "katex": "x-4\\ge 0",
+     "line": "شرط الجذر: x − 4 أكبر من أو يساوي 0."
+    },
+    {
+     "start": 9.4,
+     "dur": 8.96,
+     "katex": "x-4>0\\;\\Rightarrow\\;x>4",
+     "line": "وشرط المقام: الجذر نفسه ممنوع يساوي صفر، فنشيل حالة التساوي. يبقى x − 4 أكبر من صفر تمامًا."
+    },
+    {
+     "start": 18.36,
+     "dur": 5.16,
+     "katex": "x\\in(4,\\infty)",
+     "line": "الـ interval مفتوح من الشمال: (4, infinity)، (c)."
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "topic": "Domain and range",
+   "question": "Find the domain of $f(x)=\\ln(2x-6)$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "x>6"
+    },
+    {
+     "key": "b",
+     "katex": "x\\ge 3"
+    },
+    {
+     "key": "c",
+     "katex": "x>3"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "c",
+   "trap": "$x>6$ forgets to divide by 2; $x\\\\ge 3$ wrongly includes the endpoint, where $\\\\ln 0$ is undefined.",
+   "figure": null,
+   "audio": "solutions/audio/problem-13.mp3",
+   "duration_sec": 22.2,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 7.32,
+     "katex": "f(x)=\\ln(2x-6)",
+     "line": "الـ logarithm له شرط واحد: اللي جواه لازم يكون موجب، مش صفر ومش سالب. ده مختلف عن الجذر."
+    },
+    {
+     "start": 7.32,
+     "dur": 5.08,
+     "katex": "2x-6>0",
+     "line": "2x − 6 أكبر من صفر، مش أكبر من أو يساوي."
+    },
+    {
+     "start": 12.4,
+     "dur": 4.56,
+     "katex": "x>3",
+     "line": "2x أكبر من 6، يعني x أكبر من 3."
+    },
+    {
+     "start": 16.96,
+     "dur": 5.24,
+     "katex": "x\\in(3,\\infty)",
+     "line": "يبقى (c). اللي هيختار x أكبر من 6 يبقى قسم على 2 متأخر."
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "topic": "Domain and range",
+   "question": "Find the domain of $f(x)=\\sqrt{x-2}+\\sqrt{6-x}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "(2,6)"
+    },
+    {
+     "key": "b",
+     "katex": "\\text{None of these}"
+    },
+    {
+     "key": "c",
+     "katex": "[2,\\infty)"
+    },
+    {
+     "key": "d",
+     "katex": "[2,6]"
+    }
+   ],
+   "correct": "d",
+   "trap": "$(2,6)$ opens the ends for no reason: both endpoints make one root zero, which is allowed.",
+   "figure": null,
+   "audio": "solutions/audio/problem-14.mp3",
+   "duration_sec": 26.12,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 6.92,
+     "katex": "f(x)=\\sqrt{x-2}+\\sqrt{6-x}",
+     "line": "جذرين في نفس الدالة. الشرط بيتطبق على الاتنين، والـ domain هو الـ intersection بين الشرطين."
+    },
+    {
+     "start": 6.92,
+     "dur": 5.36,
+     "katex": "x\\ge 2",
+     "line": "الأول: x − 2 أكبر من أو يساوي 0، يعني x أكبر من أو يساوي 2."
+    },
+    {
+     "start": 12.28,
+     "dur": 6.56,
+     "katex": "x\\le 6",
+     "line": "التاني: 6 − x أكبر من أو يساوي 0، يعني x أصغر من أو يساوي 6."
+    },
+    {
+     "start": 18.84,
+     "dur": 7.28,
+     "katex": "x\\in[2,6]",
+     "line": "الـ intersection: من 2 لـ 6، والطرفين داخلين لأن الشرطين بيساووا صفر مسموح، (d)."
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "topic": "Domain and range",
+   "question": "Find the range of $f(x)=x^{2}+1$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "[1,\\infty)"
+    },
+    {
+     "key": "b",
+     "katex": "(1,\\infty)"
+    },
+    {
+     "key": "c",
+     "katex": "\\mathbb{R}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "a",
+   "trap": "$(1,\\\\infty)$ drops the vertex: $f(0)=1$ is reached, so 1 is in the range.",
+   "figure": null,
+   "audio": "solutions/audio/problem-15.mp3",
+   "duration_sec": 25.04,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 7.44,
+     "katex": "f(x)=x^{2}+1",
+     "line": "الـ range مش domain. الـ domain بنبص على x، والـ range بنبص على y: إيه القيم اللي الدالة بتوصلها فعلًا؟"
+    },
+    {
+     "start": 7.44,
+     "dur": 4.56,
+     "katex": "x^{2}\\ge 0",
+     "line": "x تربيع دايمًا أكبر من أو يساوي صفر، مهما كان x."
+    },
+    {
+     "start": 12.0,
+     "dur": 5.28,
+     "katex": "x^{2}+1\\ge 1",
+     "line": "نضيف 1 للطرفين: x تربيع زائد 1 أكبر من أو يساوي 1."
+    },
+    {
+     "start": 17.28,
+     "dur": 7.76,
+     "katex": "[1,\\infty)",
+     "line": "والقيمة 1 بتتحقق عند x = 0، فالدالة بتوصلها. الـ range: من 1 للـ infinity، (a)."
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "topic": "Domain and range",
+   "question": "Find the range of $f(x)=\\dfrac{1}{x}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\mathbb{R}"
+    },
+    {
+     "key": "b",
+     "katex": "(0,\\infty)"
+    },
+    {
+     "key": "c",
+     "katex": "(-\\infty,0)\\cup(0,\\infty)"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "c",
+   "trap": "Answering $\\\\mathbb{R}$: zero is the one value the function never takes.",
+   "figure": null,
+   "audio": "solutions/audio/problem-16.mp3",
+   "duration_sec": 24.0,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 8.24,
+     "katex": "f(x)=\\dfrac{1}{x}",
+     "line": "الدالة دي مألوفة. الـ domain: x لا تساوي صفر. السؤال دلوقتي على الـ range: هل y بتاخد كل القيم؟"
+    },
+    {
+     "start": 8.24,
+     "dur": 5.68,
+     "katex": "y=\\dfrac{1}{x}\\;\\Rightarrow\\;x=\\dfrac{1}{y}",
+     "line": "خد أي y مش صفر، وحل: x = 1/y. فيه دايمًا x بيديها."
+    },
+    {
+     "start": 13.92,
+     "dur": 6.4,
+     "katex": "y\\neq 0",
+     "line": "لكن y = 0 مستحيل، لأن كسر بسطه 1 مش بيوصل صفر أبدًا."
+    },
+    {
+     "start": 20.32,
+     "dur": 3.68,
+     "katex": "(-\\infty,0)\\cup(0,\\infty)",
+     "line": "يبقى الـ range كل الأعداد ماعدا صفر، (c)."
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "topic": "Domain and range",
+   "question": "Find the range of $f(x)=\\sqrt{x-3}$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "[0,\\infty)"
+    },
+    {
+     "key": "b",
+     "katex": "[3,\\infty)"
+    },
+    {
+     "key": "c",
+     "katex": "\\mathbb{R}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "a",
+   "trap": "$[3,\\\\infty)$ is the domain, not the range: the question asked what $y$ can be.",
+   "figure": null,
+   "audio": "solutions/audio/problem-17.mp3",
+   "duration_sec": 24.0,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 7.48,
+     "katex": "f(x)=\\sqrt{x-3}",
+     "line": "خلط شائع: الـ domain هنا x أكبر من أو يساوي 3، لكن السؤال على الـ range، يعني على y."
+    },
+    {
+     "start": 7.48,
+     "dur": 4.92,
+     "katex": "\\sqrt{x-3}\\ge 0",
+     "line": "الجذر التربيعي ناتجه دايمًا أكبر من أو يساوي صفر، مهما كان اللي جواه."
+    },
+    {
+     "start": 12.4,
+     "dur": 8.88,
+     "katex": "y\\ge 0",
+     "line": "وهل بيوصل كل القيم الموجبة؟ أيوه: عايز y = 5، خد x = 28. فأي قيمة موجبة متاحة."
+    },
+    {
+     "start": 21.28,
+     "dur": 2.72,
+     "katex": "[0,\\infty)",
+     "line": "يبقى الـ range من صفر للـ infinity، (a)."
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "topic": "Domain and range",
+   "question": "Find the range of $f(x)=|x-2|+1$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "[0,\\infty)"
+    },
+    {
+     "key": "b",
+     "katex": "[2,\\infty)"
+    },
+    {
+     "key": "c",
+     "katex": "[1,\\infty)"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "c",
+   "trap": "$[2,\\\\infty)$ uses the vertex's $x$ instead of its $y$.",
+   "figure": null,
+   "audio": "solutions/audio/problem-18.mp3",
+   "duration_sec": 23.64,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 7.12,
+     "katex": "f(x)=|x-2|+1",
+     "line": "absolute value plus constant. الـ range بتبدأ من أدنى قيمة للدالة، يعني من الـ vertex."
+    },
+    {
+     "start": 7.12,
+     "dur": 6.96,
+     "katex": "|x-2|\\ge 0",
+     "line": "الـ absolute value دايمًا أكبر من أو يساوي صفر، وأصغر قيمة ليها صفر عند x = 2."
+    },
+    {
+     "start": 14.08,
+     "dur": 5.84,
+     "katex": "f(2)=1",
+     "line": "نضيف 1: أصغر قيمة للدالة 1، وبتتحقق عند x = 2."
+    },
+    {
+     "start": 19.92,
+     "dur": 3.72,
+     "katex": "[1,\\infty)",
+     "line": "الـ range: من 1 للـ infinity، (c)."
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "topic": "Operations and composition",
+   "question": "If $f(x)=x+2$ and $g(x)=x^{2}$, then $(f\\circ g)(3)=$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "9"
+    },
+    {
+     "key": "b",
+     "katex": "25"
+    },
+    {
+     "key": "c",
+     "katex": "11"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "c",
+   "trap": "$25$ comes from computing $g(f(3))$: the inner function is the one next to the number.",
+   "figure": null,
+   "audio": "solutions/audio/problem-19.mp3",
+   "duration_sec": 24.08,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 9.64,
+     "katex": "(f\\circ g)(3)=f\\left(g(3)\\right)",
+     "line": "الـ composition ترتيبها مهم. (f ∘ g)(3) معناها f(g(3))، يعني نبدأ بالدالة اللي جنب الـ 3، وهي g."
+    },
+    {
+     "start": 9.64,
+     "dur": 4.24,
+     "katex": "g(3)=9",
+     "line": "نجيب g(3) الأول: 3 تربيع = 9."
+    },
+    {
+     "start": 13.88,
+     "dur": 4.08,
+     "katex": "f(9)=11",
+     "line": "بعدين نحط الـ 9 في f: 9 + 2 = 11."
+    },
+    {
+     "start": 17.96,
+     "dur": 6.12,
+     "katex": "(f\\circ g)(3)=11",
+     "line": "يبقى 11، (c). لو بدأت بـ f هتجيب 25، وده الترتيب المقلوب."
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "topic": "Operations and composition",
+   "question": "If $f(x)=2x+1$ and $g(x)=x^{2}-1$, then $(f\\circ g)(x)=$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\text{None of these}"
+    },
+    {
+     "key": "b",
+     "katex": "4x^{2}-1"
+    },
+    {
+     "key": "c",
+     "katex": "2x^{2}+1"
+    },
+    {
+     "key": "d",
+     "katex": "2x^{2}-1"
+    }
+   ],
+   "correct": "d",
+   "trap": "$4x^{2}-1$ comes from squaring the outer function instead of substituting into it.",
+   "figure": null,
+   "audio": "solutions/audio/problem-20.mp3",
+   "duration_sec": 23.52,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 7.92,
+     "katex": "(f\\circ g)(x)=f\\left(g(x)\\right)",
+     "line": "نفس الترتيب، بس بالـ formula: f(g(x)) معناها نحط g كلها مكان الـ x في f."
+    },
+    {
+     "start": 7.92,
+     "dur": 7.48,
+     "katex": "=2\\left(x^{2}-1\\right)+1",
+     "line": "f عندها 2x + 1، فنكتب 2 في (x تربيع ناقص 1) زائد 1."
+    },
+    {
+     "start": 15.4,
+     "dur": 7.12,
+     "katex": "=2x^{2}-1",
+     "line": "نوزّع: 2x تربيع ناقص 2 زائد 1 = 2x تربيع ناقص 1."
+    },
+    {
+     "start": 22.52,
+     "dur": 1.0,
+     "katex": "=2x^{2}-1",
+     "line": "يبقى (d)."
+    }
+   ]
+  },
+  {
+   "index": 21,
+   "topic": "Operations and composition",
+   "question": "If $f(x)=\\sqrt{x}$ and $g(x)=x-4$, the domain of $f\\circ g$ is:",
+   "options": [
+    {
+     "key": "a",
+     "katex": "x\\ge 4"
+    },
+    {
+     "key": "b",
+     "katex": "x\\ge 0"
+    },
+    {
+     "key": "c",
+     "katex": "x\\neq 4"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "a",
+   "trap": "$x\\\\ge 0$ is the domain of $f$ alone; inside a composition you test the inner output.",
+   "figure": null,
+   "audio": "solutions/audio/problem-21.mp3",
+   "duration_sec": 23.96,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 5.68,
+     "katex": "(f\\circ g)(x)=\\sqrt{x-4}",
+     "line": "الـ domain بتاع الـ composition مش دايما نفس الـ domain بتاع f. لازم نبص على اللي بيتحط جوه الـ root."
+    },
+    {
+     "start": 5.68,
+     "dur": 4.96,
+     "katex": "x-4\\ge 0",
+     "line": "الشرط: x − 4 أكبر من أو يساوي 0."
+    },
+    {
+     "start": 10.64,
+     "dur": 7.28,
+     "katex": "x\\ge 4",
+     "line": "يبقى x أكبر من أو يساوي 4. الـ condition جاي من g(x) اللي دخل جوه الـ root، مش من x نفسه."
+    },
+    {
+     "start": 17.92,
+     "dur": 6.04,
+     "katex": "x\\in[4,\\infty)",
+     "line": "يعني (a). اللي هيختار x أكبر من أو يساوي 0 يبقى باصص على f لوحدها."
+    }
+   ]
+  },
+  {
+   "index": 22,
+   "topic": "Operations and composition",
+   "question": "If $f(x)=\\dfrac{1}{x}$ and $g(x)=x+3$, then $(g\\circ f)(x)=$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\dfrac{1}{x+3}"
+    },
+    {
+     "key": "b",
+     "katex": "\\dfrac{1}{x}+3"
+    },
+    {
+     "key": "c",
+     "katex": "x+3"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "b",
+   "trap": "$\\\\frac{1}{x+3}$ adds 3 inside the denominator: substituting into $g$ keeps it outside.",
+   "figure": null,
+   "audio": "solutions/audio/problem-22.mp3",
+   "duration_sec": 18.24,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 6.44,
+     "katex": "(g\\circ f)(x)=g\\left(f(x)\\right)",
+     "line": "خد بالك من الترتيب: (g ∘ f) يعني g(f(x))، فالـ f هي اللي جوه."
+    },
+    {
+     "start": 6.44,
+     "dur": 5.16,
+     "katex": "=g\\left(\\dfrac{1}{x}\\right)=\\dfrac{1}{x}+3",
+     "line": "نحط 1/x مكان الـ x في g: (1/x) + 3."
+    },
+    {
+     "start": 11.6,
+     "dur": 5.64,
+     "katex": "=\\dfrac{1}{x}+3",
+     "line": "الـ 3 بتتضاف بره الكسر، مش جوه المقام. ده اللي بيفرق بين (a) و(b)."
+    },
+    {
+     "start": 17.24,
+     "dur": 1.0,
+     "katex": "=\\dfrac{1}{x}+3",
+     "line": "يبقى (b)."
+    }
+   ]
+  },
+  {
+   "index": 23,
+   "topic": "Operations and composition",
+   "question": "If $f(x)=x^{2}$ and $g(x)=\\sqrt{x}$, then $(f\\circ g)(x)=$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\text{None of these}"
+    },
+    {
+     "key": "b",
+     "katex": "|x|"
+    },
+    {
+     "key": "c",
+     "katex": "x^{2}"
+    },
+    {
+     "key": "d",
+     "katex": "x,\\ x\\ge 0"
+    }
+   ],
+   "correct": "d",
+   "trap": "$|x|$ is the answer for $g\\\\circ f$, not $f\\\\circ g$: order decides.",
+   "figure": null,
+   "audio": "solutions/audio/problem-23.mp3",
+   "duration_sec": 27.92,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 5.64,
+     "katex": "(f\\circ g)(x)=\\left(\\sqrt{x}\\right)^{2}",
+     "line": "الـ composition هنا بيلغي واحد من الاتنين، بس لازم نعرف مين اللي جوه، ومين اللي اتلغى."
+    },
+    {
+     "start": 5.64,
+     "dur": 7.72,
+     "katex": "=x,\\quad x\\ge 0",
+     "line": "الـ root جوه، والتربيع بره، فبيرجع x. لكن الـ root نفسه مش معرّف غير لما x أكبر من أو يساوي صفر."
+    },
+    {
+     "start": 13.36,
+     "dur": 12.04,
+     "katex": "(g\\circ f)(x)=\\sqrt{x^{2}}=|x|",
+     "line": "لو كان العكس، g(f(x)) = root of x تربيع، والنتيجة |x| مش x، لأن التربيع بيمسح الإشارة قبل الجذر."
+    },
+    {
+     "start": 25.4,
+     "dur": 2.52,
+     "katex": "=x,\\ x\\ge 0",
+     "line": "يبقى (d). وده الفرق اللي بيسألوا عليه."
+    }
+   ]
+  },
+  {
+   "index": 24,
+   "topic": "Operations and composition",
+   "question": "If $f(x)=3x-2$ and $g(x)=\\dfrac{x+2}{3}$, then $(f\\circ g)(x)=$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\text{None of these}"
+    },
+    {
+     "key": "b",
+     "katex": "3x"
+    },
+    {
+     "key": "c",
+     "katex": "\\dfrac{3x-2}{3}"
+    },
+    {
+     "key": "d",
+     "katex": "x"
+    }
+   ],
+   "correct": "d",
+   "trap": "$\\\\frac{3x-2}{3}$ comes from substituting into the wrong place: the whole $g$ replaces $x$.",
+   "figure": null,
+   "audio": "solutions/audio/problem-24.mp3",
+   "duration_sec": 22.92,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 6.44,
+     "katex": "f(x)=3x-2,\\quad g(x)=\\dfrac{x+2}{3}",
+     "line": "الشكل ده مقصود: g شكلها مقلوب f. لو طلع x، يبقى الاتنين inverse لبعض."
+    },
+    {
+     "start": 6.44,
+     "dur": 5.92,
+     "katex": "(f\\circ g)(x)=3\\cdot\\dfrac{x+2}{3}-2",
+     "line": "نحط g جوه f: 3 في ((x + 2)/3) ناقص 2."
+    },
+    {
+     "start": 12.36,
+     "dur": 4.92,
+     "katex": "=x+2-2",
+     "line": "الـ 3 بتتشال مع القسمة على 3: يفضل x + 2 − 2."
+    },
+    {
+     "start": 17.28,
+     "dur": 5.64,
+     "katex": "=x",
+     "line": "يساوي x، (d). وده معناه إن f وg inverse لبعض."
+    }
+   ]
+  },
+  {
+   "index": 25,
+   "topic": "Operations and composition",
+   "question": "If $f(x)=x+1$ and $g(x)=x-1$, then $(fg)(x)=$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "x^{2}-1"
+    },
+    {
+     "key": "b",
+     "katex": "x^{2}"
+    },
+    {
+     "key": "c",
+     "katex": "x^{2}+1"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "a",
+   "trap": "Reading $(fg)$ as composition: no circle means multiply.",
+   "figure": null,
+   "audio": "solutions/audio/problem-25.mp3",
+   "duration_sec": 15.88,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 7.56,
+     "katex": "(fg)(x)=f(x)\\cdot g(x)",
+     "line": "خد بالك من الكتابة: (fg) معناها f مضروبة في g. مش composition. الـ ∘ هي اللي تعني composition."
+    },
+    {
+     "start": 7.56,
+     "dur": 3.4,
+     "katex": "=(x+1)(x-1)",
+     "line": "نضرب: (x + 1)(x − 1)."
+    },
+    {
+     "start": 10.96,
+     "dur": 3.76,
+     "katex": "=x^{2}-1",
+     "line": "difference of two squares: x تربيع ناقص 1."
+    },
+    {
+     "start": 14.72,
+     "dur": 1.16,
+     "katex": "=x^{2}-1",
+     "line": "يبقى (a)."
+    }
+   ]
+  },
+  {
+   "index": 26,
+   "topic": "Operations and composition",
+   "question": "If $f(x)=2x$ and $g(x)=x+3$, the domain of $\\dfrac{f}{g}$ is:",
+   "options": [
+    {
+     "key": "a",
+     "katex": "x\\neq -3"
+    },
+    {
+     "key": "b",
+     "katex": "x\\neq 0"
+    },
+    {
+     "key": "c",
+     "katex": "\\mathbb{R}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "a",
+   "trap": "$x\\\\neq 0$ confuses a zero numerator with a zero denominator.",
+   "figure": null,
+   "audio": "solutions/audio/problem-26.mp3",
+   "duration_sec": 25.44,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 10.52,
+     "katex": "\\left(\\dfrac{f}{g}\\right)(x)=\\dfrac{2x}{x+3}",
+     "line": "قسمة دالتين: الشكل (f/g)(x) = f(x)/g(x). الـ route: نكتب الكسر الأول، وبعدين نشوف شرط المقام."
+    },
+    {
+     "start": 10.52,
+     "dur": 4.6,
+     "katex": "x+3\\neq 0",
+     "line": "شرط المقام: x + 3 لا يساوي 0."
+    },
+    {
+     "start": 15.12,
+     "dur": 9.08,
+     "katex": "x\\neq -3",
+     "line": "x لا يساوي minus 3. الـ 2x فوق مالوش شرط خالص، حتى لو x = 0 الكسر قيمته صفر وده مسموح."
+    },
+    {
+     "start": 24.2,
+     "dur": 1.24,
+     "katex": "x\\neq -3",
+     "line": "يبقى (a)."
+    }
+   ]
+  },
+  {
+   "index": 27,
+   "topic": "Inverse functions",
+   "question": "If $f(x)=\\dfrac{1}{x}+2$, then $f^{-1}(x)=$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\dfrac{1}{x-2}"
+    },
+    {
+     "key": "b",
+     "katex": "\\dfrac{1}{x}-2"
+    },
+    {
+     "key": "c",
+     "katex": "\\dfrac{x}{1+2x}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "a",
+   "trap": "$\\\\frac1x-2$ is the function itself rearranged, not the inverse; and $f^{-1}\\\\neq\\\\frac{1}{f}$.",
+   "figure": null,
+   "audio": "solutions/audio/problem-27.mp3",
+   "duration_sec": 29.64,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 8.88,
+     "katex": "f(x)=\\dfrac{1}{x}+2",
+     "line": "سؤال الامتحان بالحرف. أول حاجة نتأكد إننا فاهمين: f⁻¹ مش 1 على f. دي أشهر غلطة في الموضوع كله."
+    },
+    {
+     "start": 8.88,
+     "dur": 5.24,
+     "katex": "y=\\dfrac{1}{x}+2",
+     "line": "الـ route الثابت: نحط y = f(x)، وبعدين نعزل x."
+    },
+    {
+     "start": 14.12,
+     "dur": 8.44,
+     "katex": "y-2=\\dfrac{1}{x}\\;\\Rightarrow\\;x=\\dfrac{1}{y-2}",
+     "line": "نطرح 2: y − 2 = 1/x، نقلب: x = 1/(y − 2)."
+    },
+    {
+     "start": 22.56,
+     "dur": 7.08,
+     "katex": "f^{-1}(x)=\\dfrac{1}{x-2}",
+     "line": "نبدّل الاسم: f⁻¹(x) = 1/(x − 2)، (a)."
+    }
+   ]
+  },
+  {
+   "index": 28,
+   "topic": "Inverse functions",
+   "question": "If $f(x)=\\dfrac{1}{x}-2$, then $f^{-1}(x)=$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\dfrac{1}{x-2}"
+    },
+    {
+     "key": "b",
+     "katex": "\\dfrac{1}{x}-2"
+    },
+    {
+     "key": "c",
+     "katex": "\\dfrac{x}{1+2x}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "d",
+   "trap": "(a) is the Model A answer. Copying it is exactly what this question is testing.",
+   "figure": null,
+   "audio": "solutions/audio/problem-28.mp3",
+   "duration_sec": 29.44,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 6.08,
+     "katex": "f(x)=\\dfrac{1}{x}-2",
+     "line": "نفس سؤال الموديل A، بس الإشارة اتغيرت. متعتمدش على الحفظ، اعمل الخطوات."
+    },
+    {
+     "start": 6.08,
+     "dur": 6.96,
+     "katex": "y+2=\\dfrac{1}{x}",
+     "line": "y = 1/x − 2، نضيف 2: y + 2 = 1/x."
+    },
+    {
+     "start": 13.04,
+     "dur": 8.84,
+     "katex": "f^{-1}(x)=\\dfrac{1}{x+2}",
+     "line": "نقلب: x = 1/(y + 2)، يبقى f⁻¹(x) = 1/(x + 2)."
+    },
+    {
+     "start": 21.88,
+     "dur": 7.56,
+     "katex": "\\dfrac{1}{x+2}\\notin\\{a,b,c\\}",
+     "line": "الشكل ده مش موجود في الاختيارات، يبقى (d) None of these. لو اخترت (a) يبقى نسخت إجابة الموديل A."
+    }
+   ]
+  },
+  {
+   "index": 29,
+   "topic": "Inverse functions",
+   "question": "If $f(x)=3x-5$, then $f^{-1}(x)=$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\dfrac{x-5}{3}"
+    },
+    {
+     "key": "b",
+     "katex": "\\dfrac{x+5}{3}"
+    },
+    {
+     "key": "c",
+     "katex": "3x+5"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "b",
+   "trap": "$\\\\frac{x-5}{3}$ keeps the original minus instead of undoing it.",
+   "figure": null,
+   "audio": "solutions/audio/problem-29.mp3",
+   "duration_sec": 37.0,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 7.52,
+     "katex": "f(x)=3x-5",
+     "line": "الدالة خطية، فأسهل inverse في الموضوع. نفس الخطوات: y، عزل، تبديل."
+    },
+    {
+     "start": 7.52,
+     "dur": 7.8,
+     "katex": "y+5=3x",
+     "line": "y = 3x − 5، نضيف 5: y + 5 = 3x."
+    },
+    {
+     "start": 15.32,
+     "dur": 10.28,
+     "katex": "f^{-1}(x)=\\dfrac{x+5}{3}",
+     "line": "نقسم على 3: x = (y + 5)/3، يبقى f⁻¹(x) = (x + 5)/3."
+    },
+    {
+     "start": 25.6,
+     "dur": 11.4,
+     "katex": "f\\left(f^{-1}(x)\\right)=x",
+     "line": "نتأكد بسرعة: f(f⁻¹(x)) = 3·((x+5)/3) − 5 = x. مظبوط، (b)."
+    }
+   ]
+  },
+  {
+   "index": 30,
+   "topic": "Inverse functions",
+   "question": "If $f(x)=\\dfrac{3}{x-2}$, then $f^{-1}(x)=$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\text{None of these}"
+    },
+    {
+     "key": "b",
+     "katex": "\\dfrac{3}{x+2}"
+    },
+    {
+     "key": "c",
+     "katex": "\\dfrac{x}{3}+2"
+    },
+    {
+     "key": "d",
+     "katex": "\\dfrac{3}{x}+2"
+    }
+   ],
+   "correct": "d",
+   "trap": "$\\\\frac{3}{x+2}$ flips the sign of the 2 as well: only the $x$ gets inverted, the constant comes after.",
+   "figure": null,
+   "audio": "solutions/audio/problem-30.mp3",
+   "duration_sec": 29.72,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 6.4,
+     "katex": "f(x)=\\dfrac{3}{x-2}",
+     "line": "الدالة فيها 3 فوق وكسر تحت. الـ route: نعزل الـ x، والخطوة المفتاحية هي القلب."
+    },
+    {
+     "start": 6.4,
+     "dur": 8.32,
+     "katex": "y(x-2)=3",
+     "line": "y = 3/(x − 2). نضرب في (x − 2): y(x − 2) = 3."
+    },
+    {
+     "start": 14.72,
+     "dur": 9.24,
+     "katex": "x=\\dfrac{3}{y}+2",
+     "line": "نقسم على y: x − 2 = 3/y، ونضيف 2: x = 3/y + 2."
+    },
+    {
+     "start": 23.96,
+     "dur": 5.76,
+     "katex": "f^{-1}(x)=\\dfrac{3}{x}+2",
+     "line": "يبقى f⁻¹(x) = 3/x + 2، (d)."
+    }
+   ]
+  },
+  {
+   "index": 31,
+   "topic": "Inverse functions",
+   "question": "If $f(x)=\\dfrac{x}{x+1}$, then $f^{-1}(x)=$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\dfrac{x+1}{x}"
+    },
+    {
+     "key": "b",
+     "katex": "\\dfrac{x}{x-1}"
+    },
+    {
+     "key": "c",
+     "katex": "\\dfrac{x}{1-x}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "c",
+   "trap": "$\\\\frac{x}{x-1}$ has the wrong sign: after collecting, the bracket is $1-y$, not $y-1$.",
+   "figure": null,
+   "audio": "solutions/audio/problem-31.mp3",
+   "duration_sec": 36.44,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 7.92,
+     "katex": "f(x)=\\dfrac{x}{x+1}",
+     "line": "الـ x فوق وتحت. الـ route: نضرب في المقام الأول عشان نتخلص من الكسر، وبعدين نجمّع حدود الـ x."
+    },
+    {
+     "start": 7.92,
+     "dur": 6.08,
+     "katex": "y(x+1)=x",
+     "line": "y = x/(x + 1)، نضرب: y(x + 1) = x."
+    },
+    {
+     "start": 14.0,
+     "dur": 11.92,
+     "katex": "yx+y=x\\;\\Rightarrow\\;x(1-y)=y",
+     "line": "نفك: yx + y = x، ونجمّع الـ x في ناحية: y = x − yx = x(1 − y)."
+    },
+    {
+     "start": 25.92,
+     "dur": 10.52,
+     "katex": "f^{-1}(x)=\\dfrac{x}{1-x}",
+     "line": "نقسم على (1 − y): x = y/(1 − y)، يبقى f⁻¹(x) = x/(1 − x)، (c)."
+    }
+   ]
+  },
+  {
+   "index": 32,
+   "topic": "Inverse functions",
+   "question": "If $f(x)=\\sqrt{x-3}$, then $f^{-1}(x)=$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "x^{2}+3,\\ x\\ge 0"
+    },
+    {
+     "key": "b",
+     "katex": "x^{2}-3,\\ x\\ge 0"
+    },
+    {
+     "key": "c",
+     "katex": "\\sqrt{x+3}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "a",
+   "trap": "Dropping $x\\\\ge 0$ makes the inverse fail the test: the original only produced non-negative outputs.",
+   "figure": null,
+   "audio": "solutions/audio/problem-32.mp3",
+   "duration_sec": 32.64,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 5.36,
+     "katex": "f(x)=\\sqrt{x-3}",
+     "line": "دالة فيها root. نفس الخطوات، بس التربيع هو اللي بيفك الـ root."
+    },
+    {
+     "start": 5.36,
+     "dur": 8.04,
+     "katex": "y^{2}=x-3",
+     "line": "y = root of (x − 3). نربع الطرفين: y تربيع = x − 3."
+    },
+    {
+     "start": 13.4,
+     "dur": 9.44,
+     "katex": "x=y^{2}+3",
+     "line": "نضيف 3: x = y تربيع + 3، يبقى f⁻¹(x) = x تربيع + 3."
+    },
+    {
+     "start": 22.84,
+     "dur": 9.8,
+     "katex": "f^{-1}(x)=x^{2}+3,\\quad x\\ge 0",
+     "line": "والشرط: الـ y في الأصل كان root، يعني موجب، فـ f⁻¹ معرّفة لـ x أكبر من أو يساوي صفر، (a)."
+    }
+   ]
+  },
+  {
+   "index": 33,
+   "topic": "Even and odd functions",
+   "question": "Let $f(x)=x^{3}+ax^{2}+b\\sin x$, where $a,b$ are real constants. Which condition makes $f$ an odd function?",
+   "options": [
+    {
+     "key": "a",
+     "katex": "a=b=0 \\text{ only}"
+    },
+    {
+     "key": "b",
+     "katex": "b=0,\\ a \\text{ any real}"
+    },
+    {
+     "key": "c",
+     "katex": "a=0,\\ b \\text{ any real}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "c",
+   "trap": "Choosing $a=b=0$ is sufficient but not necessary: $b\\\\sin x$ is odd for every $b$, so $b$ is free.",
+   "figure": null,
+   "audio": "solutions/audio/problem-33.mp3",
+   "duration_sec": 42.36,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 11.6,
+     "katex": "f(-x)=-f(x)\\ \\text{for all }x",
+     "line": "سؤال الامتحان. أول حاجة نفتكر definition: الدالة odd لو f(minus x) = minus f(x) لكل x. مش كفاية نعوّض برقم."
+    },
+    {
+     "start": 11.6,
+     "dur": 8.2,
+     "katex": "f(-x)=-x^{3}+ax^{2}-b\\sin x",
+     "line": "نحسب f(minus x): كل x تتحول minus x، والـ sin بتبقى minus sin. الـ x تربيع بس هي اللي تفضل زي ما هي."
+    },
+    {
+     "start": 19.8,
+     "dur": 3.16,
+     "katex": "-f(x)=-x^{3}-ax^{2}-b\\sin x",
+     "line": "ونحسب minus f(x) للمقارنة."
+    },
+    {
+     "start": 22.96,
+     "dur": 15.48,
+     "katex": "ax^{2}=-ax^{2}\\;\\Rightarrow\\;a=0",
+     "line": "نقارن: الحدين التكعيبي والـ sin متطابقين. يفضل a في x تربيع تساوي minus a في x تربيع، وده مينفعش غير لو a يساوي صفر. أما b فأي قيمة، لأن b sin x odd أصلًا."
+    },
+    {
+     "start": 38.44,
+     "dur": 3.92,
+     "katex": "a=0,\\ b\\in\\mathbb{R}",
+     "line": "يبقى a = 0 وb أي عدد حقيقي، (c)."
+    }
+   ]
+  },
+  {
+   "index": 34,
+   "topic": "Even and odd functions",
+   "question": "Let $f(x)=x^{3}+ax^{2}+bx$ with $a,b$ real. Which condition makes $f$ odd?",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\text{None of these}"
+    },
+    {
+     "key": "b",
+     "katex": "b=0,\\ a \\text{ any real}"
+    },
+    {
+     "key": "c",
+     "katex": "a=b=0 \\text{ only}"
+    },
+    {
+     "key": "d",
+     "katex": "a=0,\\ b \\text{ any real}"
+    }
+   ],
+   "correct": "d",
+   "trap": "$a=b=0$ again: it works, but the question asks for the condition, and $b$ is free.",
+   "figure": null,
+   "audio": "solutions/audio/problem-34.mp3",
+   "duration_sec": 22.0,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 6.88,
+     "katex": "f(x)=x^{3}+ax^{2}+bx",
+     "line": "نفس الـ pattern بالظبط: نفصل الحدود اللي بتتغير إشارتها مع minus x عن اللي مش بتتغير."
+    },
+    {
+     "start": 6.88,
+     "dur": 6.8,
+     "katex": "x^{3},\\ bx\\ \\text{odd};\\quad ax^{2}\\ \\text{even}",
+     "line": "x مكعب وbx: الاتنين odd. ax تربيع: even، لأن minus في minus موجب."
+    },
+    {
+     "start": 13.68,
+     "dur": 7.4,
+     "katex": "a=0",
+     "line": "عشان الدالة تبقى odd، الحد الـ even لازم يختفي: a = 0. وb مالهاش شرط."
+    },
+    {
+     "start": 21.08,
+     "dur": 0.92,
+     "katex": "a=0,\\ b\\in\\mathbb{R}",
+     "line": "يبقى (d)."
+    }
+   ]
+  },
+  {
+   "index": 35,
+   "topic": "Even and odd functions",
+   "question": "Let $f(x)=a\\sin x+b\\cos x$ with $a,b$ real. Which condition makes $f$ odd?",
+   "options": [
+    {
+     "key": "a",
+     "katex": "a=0,\\ b \\text{ any real}"
+    },
+    {
+     "key": "b",
+     "katex": "b=0,\\ a \\text{ any real}"
+    },
+    {
+     "key": "c",
+     "katex": "a=b=0 \\text{ only}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "b",
+   "trap": "Swapping the two: $\\\\cos$ is the even one, so it is $b$ that must vanish.",
+   "figure": null,
+   "audio": "solutions/audio/problem-35.mp3",
+   "duration_sec": 24.48,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 5.6,
+     "katex": "f(x)=a\\sin x+b\\cos x",
+     "line": "الدالة كلها trigonometric، فالقرار بيتحدد من إشارة كل واحدة تحت minus x."
+    },
+    {
+     "start": 5.6,
+     "dur": 10.36,
+     "katex": "\\sin(-x)=-\\sin x,\\quad \\cos(-x)=\\cos x",
+     "line": "sin(minus x) = minus sin x، يبقى sin دالة odd. وcos(minus x) = cos x، يبقى cos دالة even."
+    },
+    {
+     "start": 15.96,
+     "dur": 7.52,
+     "katex": "b=0",
+     "line": "عشان f تبقى odd، لازم جزء الـ cos يختفي: b = 0. والـ a حر."
+    },
+    {
+     "start": 23.48,
+     "dur": 1.0,
+     "katex": "b=0,\\ a\\in\\mathbb{R}",
+     "line": "يبقى (b)."
+    }
+   ]
+  },
+  {
+   "index": 36,
+   "topic": "Even and odd functions",
+   "question": "Let $f(x)=ax^{5}+bx^{3}+cx+d$ with $a,b,c,d$ real. Which condition makes $f$ odd?",
+   "options": [
+    {
+     "key": "a",
+     "katex": "d=0,\\ a,b,c \\text{ any real}"
+    },
+    {
+     "key": "b",
+     "katex": "c=0,\\ a,b,d \\text{ any real}"
+    },
+    {
+     "key": "c",
+     "katex": "a=d=0"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "a",
+   "trap": "$c=0$ is about the $x$ term; the constant is what breaks oddness.",
+   "figure": null,
+   "audio": "solutions/audio/problem-36.mp3",
+   "duration_sec": 26.08,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 7.4,
+     "katex": "f(x)=ax^{5}+bx^{3}+cx+d",
+     "line": "الحد الزيادة هنا هو الرقم الثابت d. قبل ما نحسب أي حاجة، اسأل: الثابت بيعمل إيه تحت minus x؟"
+    },
+    {
+     "start": 7.4,
+     "dur": 9.64,
+     "katex": "f(-x)=-ax^{5}-bx^{3}-cx+d",
+     "line": "الحدود اللي فيها x أس فردي كلها odd. الثابت d مش بيتغير خالص: f(minus x) فيه d، وminus f(x) فيها minus d."
+    },
+    {
+     "start": 17.04,
+     "dur": 7.52,
+     "katex": "d=0",
+     "line": "عشان يتساووا، لازم d = minus d، يعني d = 0. والمعاملات التانية حرة."
+    },
+    {
+     "start": 24.56,
+     "dur": 1.52,
+     "katex": "d=0",
+     "line": "يبقى (a)."
+    }
+   ]
+  },
+  {
+   "index": 37,
+   "topic": "Even and odd functions",
+   "question": "Let $f(x)=x^{3}+ax^{2}+b|x|$ with $a,b$ real. Which condition makes $f$ odd?",
+   "options": [
+    {
+     "key": "a",
+     "katex": "a=0,\\ b \\text{ any real}"
+    },
+    {
+     "key": "b",
+     "katex": "b=0,\\ a \\text{ any real}"
+    },
+    {
+     "key": "c",
+     "katex": "a=b=0"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "c",
+   "trap": "Killing only $a$ leaves $b|x|$, which is even and keeps the function non-odd.",
+   "figure": null,
+   "audio": "solutions/audio/problem-37.mp3",
+   "duration_sec": 21.16,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 6.68,
+     "katex": "f(x)=x^{3}+ax^{2}+b|x|",
+     "line": "فيه هنا حدين مشكوك فيهم: ax تربيع وb في absolute value. لازم نفحص الاتنين."
+    },
+    {
+     "start": 6.68,
+     "dur": 6.88,
+     "katex": "|{-x}|=|x|",
+     "line": "x تربيع even. و|x| كمان even، لأن minus x جواها بتطلع نفس القيمة."
+    },
+    {
+     "start": 13.56,
+     "dur": 5.56,
+     "katex": "a=0\\ \\text{and}\\ b=0",
+     "line": "فالاتنين لازم يختفوا مع بعض: a = 0 وb = 0. مش واحد بس."
+    },
+    {
+     "start": 19.12,
+     "dur": 2.04,
+     "katex": "a=b=0",
+     "line": "يبقى (c)."
+    }
+   ]
+  },
+  {
+   "index": 38,
+   "topic": "Even and odd functions",
+   "question": "Which of the following functions is even?",
+   "options": [
+    {
+     "key": "a",
+     "katex": "f(x)=\\sin x"
+    },
+    {
+     "key": "b",
+     "katex": "f(x)=x^{3}+x"
+    },
+    {
+     "key": "c",
+     "katex": "f(x)=x+1"
+    },
+    {
+     "key": "d",
+     "katex": "f(x)=x^{4}+x^{2}"
+    }
+   ],
+   "correct": "d",
+   "trap": "$x+1$ looks harmless but the constant makes it neither even nor odd.",
+   "figure": null,
+   "audio": "solutions/audio/problem-38.mp3",
+   "duration_sec": 30.92,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 8.12,
+     "katex": "f(-x)\\ \\text{vs}\\ f(x)",
+     "line": "سؤال تصنيف. الـ route: نعوّض minus x ونقارن. مفيش shortcut غير لو الشكل واضح من الأسس."
+    },
+    {
+     "start": 8.12,
+     "dur": 8.72,
+     "katex": "(-x)^{4}+(-x)^{2}=x^{4}+x^{2}",
+     "line": "x أس 4 وx أس 2: الاتنين أس زوجي، فالإشارة بتتشال. f(minus x) = f(x)، يبقى even."
+    },
+    {
+     "start": 16.84,
+     "dur": 13.0,
+     "katex": "x^{3}+x\\ \\text{odd},\\quad \\sin x\\ \\text{odd}",
+     "line": "x مكعب زائد x: الاتنين أس فردي، فالإشارة بتتقلب، يبقى odd. وx + 1 فيها ثابت، فمش even ومش odd. وsin كمان odd."
+    },
+    {
+     "start": 29.84,
+     "dur": 1.08,
+     "katex": "f(x)=x^{4}+x^{2}\\ \\text{: even}",
+     "line": "يبقى (d)."
+    }
+   ]
+  },
+  {
+   "index": 39,
+   "topic": "Formula of a function from its graph",
+   "question": "The figure shows the graph of $f$. Which formula matches it?",
+   "options": [
+    {
+     "key": "a",
+     "katex": "f(x)=|x+3|+1"
+    },
+    {
+     "key": "b",
+     "katex": "f(x)=|x-3|+1"
+    },
+    {
+     "key": "c",
+     "katex": "f(x)=|x-3|-1"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "b",
+   "trap": "$(x+3)$ is a shift left; a vertex at $x=3$ needs $(x-3)$.",
+   "figure": {
+    "file": "figures/fig-39.png",
+    "caption": "V-shaped graph, vertex at (3,1), opening upward, arms of slope 1"
+   },
+   "audio": "solutions/audio/problem-39.mp3",
+   "duration_sec": 36.44,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 7.36,
+     "katex": "\\text{vertex of }f",
+     "line": "الرسمة على شكل V، يعني absolute value. أول حاجة نلاقيها هي الـ vertex، لأنها هي اللي بتحدد الإزاحة."
+    },
+    {
+     "start": 7.36,
+     "dur": 9.92,
+     "katex": "(3,1),\\ \\text{opening up}",
+     "line": "الـ vertex عند (3, 1)، والـ V بيفتح لفوق. الـ vertex معناها: x اللي جواها بيساوي صفر عند 3، وy عند 1."
+    },
+    {
+     "start": 17.28,
+     "dur": 8.76,
+     "katex": "f(x)=|x-3|+1",
+     "line": "الـ shift الأفقي 3 لليمين يبقى جوه الـ absolute value: x ناقص 3. والـ shift الرأسي 1 لفوق يبقى بره: زائد 1."
+    },
+    {
+     "start": 26.04,
+     "dur": 10.4,
+     "katex": "f(4)=|4-3|+1=2",
+     "line": "نتأكد من الميل: من (3,1) لـ (4,2) الميل 1، وده متوافق مع معامل 1 قدام الـ absolute value، (b)."
+    }
+   ]
+  },
+  {
+   "index": 40,
+   "topic": "Formula of a function from its graph",
+   "question": "The figure shows the graph of $f$. Which formula matches it?",
+   "options": [
+    {
+     "key": "a",
+     "katex": "f(x)=|x+2|+4"
+    },
+    {
+     "key": "b",
+     "katex": "f(x)=-|x-2|+4"
+    },
+    {
+     "key": "c",
+     "katex": "f(x)=-|x+2|+4"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "c",
+   "trap": "$|x+2|+4$ opens up: the minus in front is what flips the V, and it is easy to drop.",
+   "figure": {
+    "file": "figures/fig-40.png",
+    "caption": "inverted V, vertex at (-2,4), opening downward, arms of slope -1"
+   },
+   "audio": "solutions/audio/problem-40.mp3",
+   "duration_sec": 29.92,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 7.32,
+     "katex": "\\text{vertex, opening down}",
+     "line": "الـ V هنا مقلوب، فتحته لتحت. ده معناه إن فيه minus قدام الـ absolute value، وهي أول حاجة نثبتها."
+    },
+    {
+     "start": 7.32,
+     "dur": 7.48,
+     "katex": "(-2,4)",
+     "line": "الـ vertex عند (minus 2, 4). يعني جوه الـ absolute value: x زائد 2، وبره: زائد 4."
+    },
+    {
+     "start": 14.8,
+     "dur": 3.8,
+     "katex": "f(x)=-|x+2|+4",
+     "line": "نجمع: minus |x + 2| + 4."
+    },
+    {
+     "start": 18.6,
+     "dur": 11.32,
+     "katex": "f(0)=-|0+2|+4=2",
+     "line": "نتأكد: عند x = 0، f = minus 2 + 4 = 2، والرسمة بتوضح النقطة (0, 2) على الجناح، (c)."
+    }
+   ]
+  },
+  {
+   "index": 41,
+   "topic": "Formula of a function from its graph",
+   "question": "The figure shows the graph of a parabola. Which formula matches it?",
+   "options": [
+    {
+     "key": "a",
+     "katex": "f(x)=(x+1)^{2}-4"
+    },
+    {
+     "key": "b",
+     "katex": "\\text{None of these}"
+    },
+    {
+     "key": "c",
+     "katex": "f(x)=(x-1)^{2}+4"
+    },
+    {
+     "key": "d",
+     "katex": "f(x)=(x-1)^{2}-4"
+    }
+   ],
+   "correct": "d",
+   "trap": "$(x+1)^{2}-4$ shifts the vertex to $-1$: the sign inside follows the vertex, not the root.",
+   "figure": {
+    "file": "figures/fig-41.png",
+    "caption": "parabola opening upward, vertex at (1,-4), crossing the x-axis at -1 and 3"
+   },
+   "audio": "solutions/audio/problem-41.mp3",
+   "duration_sec": 39.08,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 7.92,
+     "katex": "f(x)=a(x-h)^{2}+k",
+     "line": "الرسمة parabola، فالشكل (x ناقص h) تربيع زائد k. الـ h وk من الـ vertex، مش من الـ roots."
+    },
+    {
+     "start": 7.92,
+     "dur": 7.56,
+     "katex": "f(x)=a(x-1)^{2}-4",
+     "line": "الـ vertex عند (1, minus 4): يبقى h = 1 وk = minus 4."
+    },
+    {
+     "start": 15.48,
+     "dur": 14.6,
+     "katex": "a=1",
+     "line": "الـ parabola بيفتح لفوق، فـ a موجب. والـ roots عند minus 1 و3، فـ a = 1 (المسافة بين الـ vertex والـ root 2، والارتفاع 4، يعني a = 4/4 = 1)."
+    },
+    {
+     "start": 30.08,
+     "dur": 9.0,
+     "katex": "f(3)=0",
+     "line": "يبقى f من x تساوي (x ناقص 1) الكل تربيع ناقص 4، (d). ونتأكد: عند x يساوي 3 الناتج صفر."
+    }
+   ]
+  },
+  {
+   "index": 42,
+   "topic": "Formula of a function from its graph",
+   "question": "If you shift the graph of $y=f(x)$ three units up and two units to the right, you get the graph of",
+   "options": [
+    {
+     "key": "a",
+     "katex": "y=f(x+2)+3"
+    },
+    {
+     "key": "b",
+     "katex": "y=f(x-3)+2"
+    },
+    {
+     "key": "c",
+     "katex": "y=f(x+3)+2"
+    },
+    {
+     "key": "d",
+     "katex": "y=f(x-2)+3"
+    }
+   ],
+   "correct": "d",
+   "trap": "$f(x+2)$ moves the graph left: inside the bracket, right means minus.",
+   "figure": null,
+   "audio": "solutions/audio/problem-42.mp3",
+   "duration_sec": 23.36,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 8.28,
+     "katex": "y=f(x)",
+     "line": "سؤال shifts، ومفيش رسمة. القاعدة كلها في سطر: الحركة الأفقية بتعمل عكس إشارتها جوه الـ bracket، والرأسية زي ما هي بره."
+    },
+    {
+     "start": 8.28,
+     "dur": 3.16,
+     "katex": "+3",
+     "line": "3 لفوق: بره الـ bracket بزائد 3."
+    },
+    {
+     "start": 11.44,
+     "dur": 5.28,
+     "katex": "f(x-2)",
+     "line": "2 لليمين: جوه الـ bracket بـ minus 2، يعني (x − 2)."
+    },
+    {
+     "start": 16.72,
+     "dur": 6.64,
+     "katex": "y=f(x-2)+3",
+     "line": "نجمع الاتنين: y = f(x − 2) + 3، (d)."
+    }
+   ]
+  },
+  {
+   "index": 43,
+   "topic": "Increasing and decreasing from a graph",
+   "question": "The figure shows the graph of $f$ over $[-4,6]$, made of three line segments and a semicircle. On what interval is $f$ decreasing?",
+   "options": [
+    {
+     "key": "a",
+     "katex": "]0,4["
+    },
+    {
+     "key": "b",
+     "katex": "]-4,0["
+    },
+    {
+     "key": "c",
+     "katex": "]2,4["
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "a",
+   "trap": "Reading the semicircle as one block: it rises on its left half and falls on its right half.",
+   "figure": {
+    "file": "figures/fig-43.png",
+    "caption": "three line segments and an upper semicircle over [-4,6]: rising to (0,5), falling to (4,0), rising to (6,1)"
+   },
+   "audio": "solutions/audio/problem-43.mp3",
+   "duration_sec": 30.68,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 8.48,
+     "katex": "\\text{read the graph left to right}",
+     "line": "السؤال مش بيطلب الحل، بيطلب نقرا الرسمة. الـ route: نمشي من الشمال لليمين ونشوف فين الخط بينزل."
+    },
+    {
+     "start": 8.48,
+     "dur": 7.44,
+     "katex": "]-4,0[\\ \\text{increasing}",
+     "line": "من minus 4 لـ 0 الرسمة بتطلع: القطعة الأولى طالعة، ونص الدايرة الأول كمان طالع."
+    },
+    {
+     "start": 15.92,
+     "dur": 7.88,
+     "katex": "]0,4[\\ \\text{decreasing}",
+     "line": "من 0 لـ 2 نص الدايرة بينزل، ومن 2 لـ 4 القطعة بينزل. الاتنين مع بعض يبقوا 0 لـ 4."
+    },
+    {
+     "start": 23.8,
+     "dur": 6.88,
+     "katex": "]0,4[",
+     "line": "من 4 لـ 6 الرسمة بتطلع تاني، فمش داخلة. يبقى الجواب ]0,4[، (a)."
+    }
+   ]
+  },
+  {
+   "index": 44,
+   "topic": "Increasing and decreasing from a graph",
+   "question": "The figure shows the graph of $f$ over $[-4,6]$, made of three line segments and a semicircle. On what interval(s) is $f$ decreasing?",
+   "options": [
+    {
+     "key": "a",
+     "katex": "]-4,0["
+    },
+    {
+     "key": "b",
+     "katex": "]-4,0[\\cup]4,6["
+    },
+    {
+     "key": "c",
+     "katex": "]4,6["
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "b",
+   "trap": "Stopping at the first decreasing piece: the question says interval(s), so collect every one.",
+   "figure": {
+    "file": "figures/fig-44.png",
+    "caption": "three line segments and a lower semicircle over [-4,6]: falling to (0,-1), rising to (4,2), falling to (6,0)"
+   },
+   "audio": "solutions/audio/problem-44.mp3",
+   "duration_sec": 33.72,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 7.64,
+     "katex": "\\text{read left to right}",
+     "line": "نفس الـ route: نمشي من الشمال لليمين. الفرق هنا إن نص الدايرة لتحت، فاتجاهه معكوس عن اللي قبله."
+    },
+    {
+     "start": 7.64,
+     "dur": 10.96,
+     "katex": "]-4,0[\\ \\text{decreasing}",
+     "line": "القطعة الأولى من minus 4 لـ minus 2 بينزل، ونص الدايرة من minus 2 لـ 0 كمان بينزل. يبقى من minus 4 لـ 0 كله نازل."
+    },
+    {
+     "start": 18.6,
+     "dur": 6.52,
+     "katex": "]0,4[\\ \\text{increasing}",
+     "line": "من 0 لـ 2 نص الدايرة طالع، ومن 2 لـ 4 القطعة طالعة. مش decreasing."
+    },
+    {
+     "start": 25.12,
+     "dur": 8.6,
+     "katex": "]-4,0[\\cup]4,6[",
+     "line": "من 4 لـ 6 القطعة بينزل. يبقى decreasing على ]minus 4, 0[ ومع ]4, 6[، (b)."
+    }
+   ]
+  },
+  {
+   "index": 45,
+   "topic": "Increasing and decreasing from a graph",
+   "question": "The figure shows the graph of $f$ over $[-4,6]$, made of three line segments and a semicircle. On what interval(s) is $f$ decreasing?",
+   "options": [
+    {
+     "key": "a",
+     "katex": "]0,2["
+    },
+    {
+     "key": "b",
+     "katex": "]2,4["
+    },
+    {
+     "key": "c",
+     "katex": "]0,2[\\cup]4,6["
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "c",
+   "trap": "$]0,4[$ assumes the fall is continuous: here the graph rises again between 2 and 4.",
+   "figure": {
+    "file": "figures/fig-45.png",
+    "caption": "three line segments and an upper semicircle over [-4,6]: rising to (0,3), falling to (2,1), rising to (4,3), falling to (6,2)"
+   },
+   "audio": "solutions/audio/problem-45.mp3",
+   "duration_sec": 24.72,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 7.0,
+     "katex": "\\text{read left to right}",
+     "line": "نفس القراءة من الشمال لليمين، بس خد بالك: الرسمة هنا بتطلع وتنزل أكتر من مرة."
+    },
+    {
+     "start": 7.0,
+     "dur": 4.92,
+     "katex": "]0,2[\\ \\text{decreasing}",
+     "line": "من minus 4 لـ 0 طالعة، ومن 0 لـ 2 نص الدايرة بينزل."
+    },
+    {
+     "start": 11.92,
+     "dur": 4.48,
+     "katex": "]2,4[\\ \\text{increasing}",
+     "line": "من 2 لـ 4 القطعة طالعة، فمش decreasing."
+    },
+    {
+     "start": 16.4,
+     "dur": 8.32,
+     "katex": "]0,2[\\cup]4,6[",
+     "line": "من 4 لـ 6 القطعة بينزل تاني. يبقى ]0,2[ مع ]4,6[، (c)."
+    }
+   ]
+  },
+  {
+   "index": 46,
+   "topic": "Exponential, logarithmic and trigonometric basics",
+   "question": "$\\log_{2}8=$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "2"
+    },
+    {
+     "key": "b",
+     "katex": "3"
+    },
+    {
+     "key": "c",
+     "katex": "4"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "b",
+   "trap": "Answering 4 because $2\\\\times 4=8$: a logarithm asks for the exponent, not the multiplier.",
+   "figure": null,
+   "audio": "solutions/audio/problem-46.mp3",
+   "duration_sec": 18.6,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 9.64,
+     "katex": "\\log_{2}8=x\\;\\Leftrightarrow\\;2^{x}=8",
+     "line": "الـ logarithm سؤال بسيط لو ترجمته: هو الأس. log بالـ base 2 للعدد 8 معناها: 2 أس كام تساوي 8؟"
+    },
+    {
+     "start": 9.64,
+     "dur": 6.4,
+     "katex": "2^{3}=8",
+     "line": "نجرب: 2 أس 2 = 4، 2 أس 3 = 8. يبقى الأس 3."
+    },
+    {
+     "start": 16.04,
+     "dur": 2.56,
+     "katex": "\\log_{2}8=3",
+     "line": "يبقى log = 3، (b)."
+    }
+   ]
+  },
+  {
+   "index": 47,
+   "topic": "Exponential, logarithmic and trigonometric basics",
+   "question": "$\\log_{3}\\dfrac{1}{9}=$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "\\text{None of these}"
+    },
+    {
+     "key": "b",
+     "katex": "2"
+    },
+    {
+     "key": "c",
+     "katex": "\\dfrac{1}{2}"
+    },
+    {
+     "key": "d",
+     "katex": "-2"
+    }
+   ],
+   "correct": "d",
+   "trap": "$2$ is the size of the exponent in $9=3^{2}$, but the fraction makes it negative.",
+   "figure": null,
+   "audio": "solutions/audio/problem-47.mp3",
+   "duration_sec": 17.4,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 6.88,
+     "katex": "\\log_{3}\\dfrac{1}{9}=x\\;\\Leftrightarrow\\;3^{x}=\\dfrac{1}{9}",
+     "line": "نفس السؤال، بس الناتج كسر أقل من واحد. اسأل: 3 أس كام تساوي واحد على 9؟"
+    },
+    {
+     "start": 6.88,
+     "dur": 8.04,
+     "katex": "\\dfrac{1}{9}=3^{-2}",
+     "line": "واحد على 9 هو 3 أس minus 2، لأن 3 تربيع = 9، والقلب بيقلب إشارة الأس."
+    },
+    {
+     "start": 14.92,
+     "dur": 2.48,
+     "katex": "\\log_{3}\\dfrac{1}{9}=-2",
+     "line": "يبقى الأس minus 2، (d)."
+    }
+   ]
+  },
+  {
+   "index": 48,
+   "topic": "Exponential, logarithmic and trigonometric basics",
+   "question": "Find the domain of $f(x)=\\log(5-x)$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "x>5"
+    },
+    {
+     "key": "b",
+     "katex": "x<5"
+    },
+    {
+     "key": "c",
+     "katex": "x\\le 5"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "b",
+   "trap": "$x>5$ is the sign-flip trap; and $x\\\\le 5$ wrongly allows $\\\\log 0$.",
+   "figure": null,
+   "audio": "solutions/audio/problem-48.mp3",
+   "duration_sec": 20.8,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 7.68,
+     "katex": "f(x)=\\log(5-x)",
+     "line": "نفس شرط الـ log اللي في Q13: اللي جواه موجب تمامًا. اللي بيتغير هنا هو الشكل، والإشارة على الـ x."
+    },
+    {
+     "start": 7.68,
+     "dur": 2.64,
+     "katex": "5-x>0",
+     "line": "5 − x أكبر من صفر."
+    },
+    {
+     "start": 10.32,
+     "dur": 4.84,
+     "katex": "x<5",
+     "line": "ننقل: 5 أكبر من x، يعني x أصغر من 5."
+    },
+    {
+     "start": 15.16,
+     "dur": 5.64,
+     "katex": "x\\in(-\\infty,5)",
+     "line": "يبقى (b). اللي هيختار x أكبر من 5 يبقى نسي إن الـ x عليها minus."
+    }
+   ]
+  },
+  {
+   "index": 49,
+   "topic": "Exponential, logarithmic and trigonometric basics",
+   "question": "Solve: $2^{x}>8$",
+   "options": [
+    {
+     "key": "a",
+     "katex": "(3,\\infty)"
+    },
+    {
+     "key": "b",
+     "katex": "(4,\\infty)"
+    },
+    {
+     "key": "c",
+     "katex": "(-\\infty,3)"
+    },
+    {
+     "key": "d",
+     "katex": "[3,\\infty)"
+    }
+   ],
+   "correct": "a",
+   "trap": "$[3,\\\\infty)$ includes 3, but at $x=3$ the two sides are equal, not greater.",
+   "figure": null,
+   "audio": "solutions/audio/problem-49.mp3",
+   "duration_sec": 28.16,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 8.16,
+     "katex": "2^{x}>8",
+     "line": "متباينة أسية. الـ route: نوحّد الأساس. 8 هي 2 أس 3، فالاتنين هيبقوا أساس 2."
+    },
+    {
+     "start": 8.16,
+     "dur": 4.0,
+     "katex": "2^{x}>2^{3}",
+     "line": "نكتب 8 = 2 أس 3."
+    },
+    {
+     "start": 12.16,
+     "dur": 8.6,
+     "katex": "x>3",
+     "line": "الأساس 2 أكبر من 1، فالدالة الأسية increasing، يعني المقارنة تفضل زي ما هي: x أكبر من 3."
+    },
+    {
+     "start": 20.76,
+     "dur": 7.4,
+     "katex": "x\\in(3,\\infty)",
+     "line": "بالـ interval: (3, infinity)، (a). ولو الأساس كان أصغر من 1، الاتجاه كان اتقلب."
+    }
+   ]
+  },
+  {
+   "index": 50,
+   "topic": "Exponential, logarithmic and trigonometric basics",
+   "question": "The period of $f(x)=\\sin(2x)$ is:",
+   "options": [
+    {
+     "key": "a",
+     "katex": "2\\pi"
+    },
+    {
+     "key": "b",
+     "katex": "\\pi"
+    },
+    {
+     "key": "c",
+     "katex": "\\dfrac{\\pi}{2}"
+    },
+    {
+     "key": "d",
+     "katex": "\\text{None of these}"
+    }
+   ],
+   "correct": "b",
+   "trap": "$\\\\frac{\\\\pi}{2}$ comes from dividing by 4 or multiplying instead of dividing by 2.",
+   "figure": null,
+   "audio": "solutions/audio/problem-50.mp3",
+   "duration_sec": 17.12,
+   "steps": [
+    {
+     "start": 0.0,
+     "dur": 7.08,
+     "katex": "\\sin x:\\ \\text{period }2\\pi",
+     "line": "الـ period معناه: أقل مسافة في x الدالة بتتكرر بعدها. لـ sin لوحدها الـ period اتنين pi."
+    },
+    {
+     "start": 7.08,
+     "dur": 7.36,
+     "katex": "T=\\dfrac{2\\pi}{2}",
+     "line": "لما نضرب الـ x في رقم، الدالة بتتكرر أسرع. الـ rule: نقسم الـ period الأصلي على المعامل."
+    },
+    {
+     "start": 14.44,
+     "dur": 2.68,
+     "katex": "T=\\pi",
+     "line": "يبقى الـ period pi، (b)."
+    }
+   ]
+  }
+ ]
+}
